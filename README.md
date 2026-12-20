@@ -184,7 +184,7 @@ Não é necessário instalar bibliotecas externas para essas funcionalidades.
 
 **📖 Artigo completo no blog RodRobot:**
 
-[LINK DO ARTIGO NO BLOG – ADICIONAR POSTERIORMENTE]
+https://rodrobot.blogspot.com/2026/12/monitor-cardiaco-com-esp32-e-pulse.html
 
 **🎬 Vídeo demonstrativo no YouTube:**
 
