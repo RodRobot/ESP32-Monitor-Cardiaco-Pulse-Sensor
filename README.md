@@ -188,7 +188,7 @@ https://rodrobot.blogspot.com/2026/12/monitor-cardiaco-com-esp32-e-pulse.html
 
 **🎬 Vídeo demonstrativo no YouTube:**
 
-[LINK DO VÍDEO NO YOUTUBE – ADICIONAR POSTERIORMENTE]
+https://www.youtube.com/watch?v=uuWcrkWiAGA
 
 **🌐 Página de projetos RodRobot:**
 
